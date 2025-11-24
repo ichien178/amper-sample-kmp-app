@@ -1,0 +1,40 @@
+product: jvm/app
+
+settings:
+  ktor: enabled
+  kotlin:
+    serialization: json
+  jvm:
+    mainClass: com.example.com.ApplicationKt
+
+dependencies:
+  - $ktor.server.core
+  - $ktor.server.netty
+  - $ktor.server.configYaml
+  - $ktor.server.contentNegotiation
+  - $ktor.serialization.kotlinx.json
+  - $kotlin.serialization.json
+  - $ktor.server.cors
+  - $ktor.server.statusPages
+  - ch.qos.logback:logback-classic:1.5.18
+  # Exposed ORM
+  - org.jetbrains.exposed:exposed-core:0.61.0
+  - org.jetbrains.exposed:exposed-jdbc:0.61.0
+  - org.jetbrains.exposed:exposed-dao:0.61.0
+  - org.jetbrains.exposed:exposed-java-time:0.61.0
+  # PostgreSQL
+  - org.postgresql:postgresql:42.7.2
+  # Connection Pool
+  - com.zaxxer:HikariCP:7.0.2
+  # Flyway Database Migration
+  - org.flywaydb:flyway-core:10.21.0
+  - org.flywaydb:flyway-database-postgresql:10.21.0
+
+test-dependencies:
+  - $ktor.server.testHost
+  # Kotest
+  - io.kotest:kotest-runner-junit5:5.9.1
+  - io.kotest:kotest-assertions-core:5.9.1
+  - io.kotest:kotest-framework-engine:5.9.1
+  # JUnit Platform
+  - org.junit.platform:junit-platform-launcher:1.11.4

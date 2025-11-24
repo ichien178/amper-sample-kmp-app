@@ -1,0 +1,31 @@
+product: android/app
+
+dependencies:
+  - $compose.foundation
+  - $compose.material3
+  # Compose integration with Android activities
+  - androidx.activity:activity-compose:1.7.2
+
+  # ViewModel support for Compose
+  - androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7
+
+  # Ktor Client for API communication
+  - io.ktor:ktor-client-core:3.0.3
+  - io.ktor:ktor-client-android:3.0.3
+  - io.ktor:ktor-client-content-negotiation:3.0.3
+  - io.ktor:ktor-serialization-kotlinx-json:3.0.3
+  - io.ktor:ktor-client-logging:3.0.3
+
+  # Kotlinx Serialization
+  - org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3
+
+  # Coroutines
+  - org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0
+  - org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0
+
+settings:
+  kotlin:
+    serialization: enabled
+  android:
+    namespace: "jp.ichien178.sample.app"
+  compose: enabled

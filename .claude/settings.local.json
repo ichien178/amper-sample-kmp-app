@@ -1,0 +1,50 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./amper run:*)",
+      "mcp__serena__list_dir",
+      "mcp__serena__get_symbols_overview",
+      "mcp__git__git_create_branch",
+      "mcp__context7__resolve-library-id",
+      "mcp__git__git_status",
+      "mcp__git__git_checkout",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Android Todo アプリケーション実装\n\nKtorサーバーAPIと連携するAndroidアプリケーションを実装。\n\n主な機能:\n- Todo一覧表示\n- Todo作成\n- Todo完了状態の切り替え\n\n技術スタック:\n- Ktor Client（HTTP通信）\n- Jetpack Compose（宣言的UI）\n- ViewModel（状態管理）\n- Repository パターン（データ層）\n- kotlinx.serialization（JSON変換）\n\n実装内容:\n- Data Layer: DTO, Repository, Ktor Client設定\n- Business Logic Layer: ViewModel, UiState\n- Presentation Layer: TodoScreen, TodoItem, AddTodoDialog\n- ドキュメント: design.md, task.md, implementation.md\nEOF\n)\")",
+      "mcp__serena__find_symbol",
+      "WebSearch",
+      "WebFetch(domain:qiita.com)",
+      "WebFetch(domain:zenn.dev)",
+      "Bash(docker-compose ps:*)",
+      "Bash(docker-compose exec:*)",
+      "Bash(PGPASSWORD=password psql:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker-compose logs:*)",
+      "Bash(env)",
+      "Bash(timeout 30 ./amper run:*)",
+      "Bash(./amper clean:*)",
+      "Bash(docker-compose:*)",
+      "Bash(DB_URL=\"jdbc:postgresql://localhost:5433/main\" DB_USER=\"ichien\" DB_PASSWORD=\"password\" timeout 30 ./amper run:*)",
+      "Bash(DB_URL=\"jdbc:postgresql://localhost:5433/main\" DB_USER=\"ichien\" DB_PASSWORD=\"password\" ./amper run:*)",
+      "Bash(docker exec:*)",
+      "Bash(DB_URL=\"jdbc:postgresql://localhost:5433/main\" DB_USER=\"main\" DB_PASSWORD=\"password\" ./amper run:*)",
+      "Bash(DB_URL=\"jdbc:postgresql://127.0.0.1:5433/main\" DB_USER=\"ichien\" DB_PASSWORD=\"password\" ./amper run:*)",
+      "Bash(docker port:*)",
+      "Bash(lsof:*)",
+      "Bash(nc:*)",
+      "Bash(./reset-db.sh:*)",
+      "mcp__serena__find_file",
+      "Bash(docker logs:*)",
+      "WebFetch(domain:github.com)",
+      "mcp__context7__get-library-docs",
+      "Bash(timeout 60 ../amper run:*)",
+      "Bash(../amper run)",
+      "WebFetch(domain:ajalt.github.io)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "git",
+    "context7",
+    "serena"
+  ]
+}

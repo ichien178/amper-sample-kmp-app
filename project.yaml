@@ -1,0 +1,9 @@
+# Amper Multi-Module Project Configuration
+# 参考:
+# - https://github.com/JetBrains/amper/blob/main/docs/Documentation.md
+# - https://github.com/JetBrains/amper/tree/release/0.8/examples/compose-multiplatform
+
+modules:
+  - backend          # Ktor サーバー (jvm/app)
+  - android-app  # client - android
+  - cli  # client - jvm/cli
